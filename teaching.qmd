@@ -1,0 +1,8 @@
+---
+title: "Teaching"
+---
+
+**Mathematics for Cognitive Science**: ENS Cognitive Studies department (2022–2025), CogSup master's at Université Paris Cité (2025–).
+
+- [Linear algebra — slides](teaching/linalg.pdf) · [exercises](teaching/linalg_ex.pdf)
+- [Differential equations — slides](teaching/eqdiff.pdf) · [exercises](teaching/eqdiff_ex.pdf)

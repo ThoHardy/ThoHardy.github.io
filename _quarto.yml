@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - cv.pdf
+    - teaching/*.pdf
+
+website:
+  title: "Thomas Hardy"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.pdf
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/ThoHardy
+      - icon: envelope
+        href: mailto:YOUR_EMAIL
+
+format:
+  html:
+    theme: cosmo
+    toc: false

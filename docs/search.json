@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Mathematics for Cognitive Science: ENS Cognitive Studies department (2022–2025), CogSup master’s at Université Paris Cité (2025–).\n\nLinear algebra — slides · exercises\nDifferential equations — slides · exercises"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Thomas Hardy",
+    "section": "",
+    "text": "PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), ENS Ulm alumnus (Cognitive Studies).\nI model the latent dynamics of conscious access from EEG, and I work on what these mechanisms imply for artificial systems: how to tell all-or-none from graded access, and which parts of an LLM’s internal states can be verbally reported."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: LEADyna."
+  },
+  {
+    "objectID": "research.html#latent-dynamics-of-conscious-access-eeg",
+    "href": "research.html#latent-dynamics-of-conscious-access-eeg",
+    "title": "Research",
+    "section": "",
+    "text": "Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: LEADyna."
+  },
+  {
+    "objectID": "research.html#all-or-none-vs-graded-access-a-formal-framework",
+    "href": "research.html#all-or-none-vs-graded-access-a-formal-framework",
+    "title": "Research",
+    "section": "All-or-none vs graded access: a formal framework",
+    "text": "All-or-none vs graded access: a formal framework\nSignal detection theory and its temporal extensions (SPRT, drift diffusion) used to state the debate precisely enough to test it."
+  },
+  {
+    "objectID": "research.html#consciousness-inspired-probes-of-llms",
+    "href": "research.html#consciousness-inspired-probes-of-llms",
+    "title": "Research",
+    "section": "Consciousness-inspired probes of LLMs",
+    "text": "Consciousness-inspired probes of LLMs\nA CoT-induced “blink” in language models, and the verbalisable workspace (J-space) as a candidate marker of reportability in AI."
+  }
+]

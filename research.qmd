@@ -1,0 +1,12 @@
+---
+title: "Research"
+---
+
+## Latent dynamics of conscious access (EEG)
+Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: [LEADyna](https://github.com/ThoHardy/REPO).
+
+## All-or-none vs graded access: a formal framework
+Signal detection theory and its temporal extensions (SPRT, drift diffusion) used to state the debate precisely enough to test it.
+
+## Consciousness-inspired probes of LLMs
+A CoT-induced "blink" in language models, and the verbalisable workspace (J-space) as a candidate marker of reportability in AI.

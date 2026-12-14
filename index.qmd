@@ -14,6 +14,7 @@ about:
       href: cv.pdf
 ---
 
-PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), ENS Ulm alumnus (Cognitive Studies).
+PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), under the supervision of Pr. Claire Sergent [Sergent Consciousness Lab](https://sergent-consciousness-lab.u-paris.fr/). 
+ENS Ulm alumnus (Cognitive Studies).
 
-I model the latent dynamics of conscious access from EEG, and I work on what these mechanisms imply for artificial systems: how to tell all-or-none from graded access, and which parts of an LLM's internal states can be verbally reported.
+I model the latent dynamics of consciousness (defined as reportability) from multiple measurement methods, and I work on what these mechanisms imply for biological and artificial cognitive systems.

@@ -18,34 +18,69 @@
     "href": "index.html",
     "title": "Thomas Hardy",
     "section": "",
-    "text": "PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), ENS Ulm alumnus (Cognitive Studies).\nI model the latent dynamics of conscious access from EEG, and I work on what these mechanisms imply for artificial systems: how to tell all-or-none from graded access, and which parts of an LLM’s internal states can be verbally reported."
+    "text": "PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), under the supervision of Pr. Claire Sergent Sergent Consciousness Lab. ENS Ulm alumnus (Cognitive Studies).\nI model the latent dynamics of consciousness (defined as reportability) from multiple measurement methods, and I work on what these mechanisms imply for biological and artificial cognitive systems."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html",
+    "href": "HOW_TO_UPDATE.html",
+    "title": "How to update my website",
+    "section": "",
+    "text": "This file stays on my computer only. It is listed in .gitignore, so git never uploads it.\nThe site is built with Quarto (a tool that turns .qmd text files into web pages). It is hosted by GitHub Pages (GitHub’s free website hosting), which serves the docs/ folder of this repository at https://thohardy.github.io.\n\n\nIn Git Bash:\ncd /c/Users/thoma/Documents/ThoHardy.github.io\nquarto preview                 # opens the site in my browser; check it, then Ctrl+C\nquarto render                  # rebuilds docs/ (the published site)\ngit add .\ngit commit -m \"Short description of the change\"\ngit push\nThe site updates 1–2 minutes after the push. Reload it with Ctrl+F5 to bypass the browser’s cache.\n\n\n\n\n\n\nWhat I want to change\nFile to edit\n\n\n\n\nHome page (bio, photo, links)\nindex.qmd, photo.jpg\n\n\nResearch projects\nresearch.qmd\n\n\nTeaching page\nteaching.qmd\n\n\nMenu bar, site title, email\n_quarto.yml\n\n\nCV\nreplace cv.pdf (compile on Overleaf, Download PDF)\n\n\nCourse slides\nPDFs in teaching/\n\n\n\nNever edit anything inside docs/ by hand: quarto render overwrites it.\n\n\n\nUpdate my CV: export the new PDF from Overleaf, save it over cv.pdf (check that Windows didn’t name it cv.pdf.pdf), then run the commands above.\nAdd a new course chapter: 1. In PowerPoint: File → Export → Create PDF/XPS, and save it in teaching/ as chapterN.pdf (no spaces in the name). 2. Add a row to the table in teaching.qmd: | N | Topic of the chapter | [PDF](teaching/chapterN.pdf) |\nAdd a new page (e.g. blog.qmd): 1. Create the file with a header: ---    title: \"Blog\"    --- 2. Add it to the menu in _quarto.yml, under navbar: left:: yaml          - href: blog.qmd            text: Blog\nAdd another kind of file to the site (posters, papers…): put it in a folder (e.g. posters/) and add a line - posters/*.pdf under resources: in _quarto.yml. Otherwise Quarto won’t copy it into docs/.\n\n\n\n\nquarto: command not found: Quarto isn’t installed on this computer. In PowerShell, run winget install --id Posit.Quarto -e, then reopen Git Bash.\nNo such file or directory with cd: use forward slashes (/c/Users/...), not C:\\Users\\....\nA link gives a 404 (page not found) error: check that the file name matches exactly, including upper and lower case, that it is listed under resources: if it isn’t a .qmd, and that I ran quarto render before pushing.\ngit push is rejected (“fetch first”): someone, maybe me from another computer, changed the repository on GitHub. Run git pull, then git push again.\nThe site looks unstyled: check that docs/.nojekyll exists. If it doesn’t, run touch docs/.nojekyll and push again.\n\n\n\n\ngit clone https://github.com/ThoHardy/ThoHardy.github.io.git\nThen install Quarto (see above). The .pptx files and this tutorial are not on GitHub, so copy them over manually if I need them."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html#every-time-i-change-something",
+    "href": "HOW_TO_UPDATE.html#every-time-i-change-something",
+    "title": "How to update my website",
+    "section": "",
+    "text": "In Git Bash:\ncd /c/Users/thoma/Documents/ThoHardy.github.io\nquarto preview                 # opens the site in my browser; check it, then Ctrl+C\nquarto render                  # rebuilds docs/ (the published site)\ngit add .\ngit commit -m \"Short description of the change\"\ngit push\nThe site updates 1–2 minutes after the push. Reload it with Ctrl+F5 to bypass the browser’s cache."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html#where-things-are",
+    "href": "HOW_TO_UPDATE.html#where-things-are",
+    "title": "How to update my website",
+    "section": "",
+    "text": "What I want to change\nFile to edit\n\n\n\n\nHome page (bio, photo, links)\nindex.qmd, photo.jpg\n\n\nResearch projects\nresearch.qmd\n\n\nTeaching page\nteaching.qmd\n\n\nMenu bar, site title, email\n_quarto.yml\n\n\nCV\nreplace cv.pdf (compile on Overleaf, Download PDF)\n\n\nCourse slides\nPDFs in teaching/\n\n\n\nNever edit anything inside docs/ by hand: quarto render overwrites it."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html#common-tasks",
+    "href": "HOW_TO_UPDATE.html#common-tasks",
+    "title": "How to update my website",
+    "section": "",
+    "text": "Update my CV: export the new PDF from Overleaf, save it over cv.pdf (check that Windows didn’t name it cv.pdf.pdf), then run the commands above.\nAdd a new course chapter: 1. In PowerPoint: File → Export → Create PDF/XPS, and save it in teaching/ as chapterN.pdf (no spaces in the name). 2. Add a row to the table in teaching.qmd: | N | Topic of the chapter | [PDF](teaching/chapterN.pdf) |\nAdd a new page (e.g. blog.qmd): 1. Create the file with a header: ---    title: \"Blog\"    --- 2. Add it to the menu in _quarto.yml, under navbar: left:: yaml          - href: blog.qmd            text: Blog\nAdd another kind of file to the site (posters, papers…): put it in a folder (e.g. posters/) and add a line - posters/*.pdf under resources: in _quarto.yml. Otherwise Quarto won’t copy it into docs/."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html#if-something-goes-wrong",
+    "href": "HOW_TO_UPDATE.html#if-something-goes-wrong",
+    "title": "How to update my website",
+    "section": "",
+    "text": "quarto: command not found: Quarto isn’t installed on this computer. In PowerShell, run winget install --id Posit.Quarto -e, then reopen Git Bash.\nNo such file or directory with cd: use forward slashes (/c/Users/...), not C:\\Users\\....\nA link gives a 404 (page not found) error: check that the file name matches exactly, including upper and lower case, that it is listed under resources: if it isn’t a .qmd, and that I ran quarto render before pushing.\ngit push is rejected (“fetch first”): someone, maybe me from another computer, changed the repository on GitHub. Run git pull, then git push again.\nThe site looks unstyled: check that docs/.nojekyll exists. If it doesn’t, run touch docs/.nojekyll and push again."
+  },
+  {
+    "objectID": "HOW_TO_UPDATE.html#working-from-another-computer",
+    "href": "HOW_TO_UPDATE.html#working-from-another-computer",
+    "title": "How to update my website",
+    "section": "",
+    "text": "git clone https://github.com/ThoHardy/ThoHardy.github.io.git\nThen install Quarto (see above). The .pptx files and this tutorial are not on GitHub, so copy them over manually if I need them."
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: LEADyna."
+    "text": "My phd aims at answering an old question in consciousness science: is access consciousness an all-or-none, or a gradual phenomenon? In other words, when an unconsciouscious neural representation is really weak and competes for the access to consciousness, can it become “weakly reportable”, or is it just non reportable most of the time, and 100% reportable time to time? While this question is foundamentally fascinating, I think it is ill-posed. Especially when investigated with the tools of neuroscience: I’m not convinced that the distributions of behavioral responses, or specific ERP components, can give a really convincing answer. To me, answering it requires defining and measuring more foundamental concepts in a much more robust way: in particular, the concept of a neural representation, and dynamically relevant notions of all-or-noneness. For this reason, I have designed, with my supervisor Claire Sergent, a formal framework for neuro-cognitive modeling designed specifically for dynamical hypothesis testing like the all-or-none question. More than just a theoretical ground work, this project also includes simple fittable models that can make explicit dynamical hypotheses, and test them against each-other. This project is called “LEADyna” for “Latent Evidence Accumulation Dynamics”, it is still under revision and will be published very soon. We are currently re-analyzing multiple datasets under this framework, including Sergent et al., 2021, the starting point of this work. Publications to come. LEADyna"
   },
   {
-    "objectID": "research.html#latent-dynamics-of-conscious-access-eeg",
-    "href": "research.html#latent-dynamics-of-conscious-access-eeg",
+    "objectID": "research.html#from-consciousness-to-cognition-in-general",
+    "href": "research.html#from-consciousness-to-cognition-in-general",
     "title": "Research",
     "section": "",
-    "text": "Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: LEADyna."
+    "text": "My phd aims at answering an old question in consciousness science: is access consciousness an all-or-none, or a gradual phenomenon? In other words, when an unconsciouscious neural representation is really weak and competes for the access to consciousness, can it become “weakly reportable”, or is it just non reportable most of the time, and 100% reportable time to time? While this question is foundamentally fascinating, I think it is ill-posed. Especially when investigated with the tools of neuroscience: I’m not convinced that the distributions of behavioral responses, or specific ERP components, can give a really convincing answer. To me, answering it requires defining and measuring more foundamental concepts in a much more robust way: in particular, the concept of a neural representation, and dynamically relevant notions of all-or-noneness. For this reason, I have designed, with my supervisor Claire Sergent, a formal framework for neuro-cognitive modeling designed specifically for dynamical hypothesis testing like the all-or-none question. More than just a theoretical ground work, this project also includes simple fittable models that can make explicit dynamical hypotheses, and test them against each-other. This project is called “LEADyna” for “Latent Evidence Accumulation Dynamics”, it is still under revision and will be published very soon. We are currently re-analyzing multiple datasets under this framework, including Sergent et al., 2021, the starting point of this work. Publications to come. LEADyna"
   },
   {
-    "objectID": "research.html#all-or-none-vs-graded-access-a-formal-framework",
-    "href": "research.html#all-or-none-vs-graded-access-a-formal-framework",
+    "objectID": "research.html#from-cognition-to-ai-interpretability-and-neuroai",
+    "href": "research.html#from-cognition-to-ai-interpretability-and-neuroai",
     "title": "Research",
-    "section": "All-or-none vs graded access: a formal framework",
-    "text": "All-or-none vs graded access: a formal framework\nSignal detection theory and its temporal extensions (SPRT, drift diffusion) used to state the debate precisely enough to test it."
-  },
-  {
-    "objectID": "research.html#consciousness-inspired-probes-of-llms",
-    "href": "research.html#consciousness-inspired-probes-of-llms",
-    "title": "Research",
-    "section": "Consciousness-inspired probes of LLMs",
-    "text": "Consciousness-inspired probes of LLMs\nA CoT-induced “blink” in language models, and the verbalisable workspace (J-space) as a candidate marker of reportability in AI."
+    "section": "From cognition to AI interpretability and NeuroAI",
+    "text": "From cognition to AI interpretability and NeuroAI\nUnderstanding AI reportability is a big question now. Since Anthropic released their J-Space paper, many articles developped or criticized its similarity with human functions. I think that a proper neuro-cognitive theory, including (but not only) the approach I propose for understanding human perception, should be usable on AI systems. I am thus currently working on translating some consciousness-related behavioral experiments commonly used in the field to LLMs, as a first approach on this question. I am also looking for opportunities to jointly explore the features of natural and artificial reportability - to me, a necessary step for understanding both these topics. Publications to come."
   }
 ]

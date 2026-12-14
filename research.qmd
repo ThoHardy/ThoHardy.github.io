@@ -4,18 +4,38 @@ title: "Research"
 
 ## From consciousness to cognition in general
 My phd aims at answering an old question in consciousness science: is access consciousness an all-or-none, or a gradual phenomenon? 
-In other words, when an unconsciouscious neural representation is really weak and competes for the access to consciousness, can it become "weakly reportable", or is it just non reportable most of the time, and 100% reportable time to time?
-While this question is foundamentally fascinating, I think it is ill-posed. Especially when investigated with the tools of neuroscience: I'm not convinced that the distributions of behavioral responses, or specific ERP components, can give a really convincing answer.
-To me, answering it requires defining and measuring more foundamental concepts in a much more robust way: in particular, the concept of a neural representation, and dynamically relevant notions of all-or-noneness.
-For this reason, I have designed, with my supervisor Claire Sergent, a formal framework for neuro-cognitive modeling designed specifically for dynamical hypothesis testing like the all-or-none question. 
-More than just a theoretical ground work, this project also includes simple fittable models that can make explicit dynamical hypotheses, and test them against each-other.
-This project is called "LEADyna" for "Latent Evidence Accumulation Dynamics", it is still under revision and will be published very soon. We are currently re-analyzing multiple datasets under this framework, including Sergent et al., 2021, the starting point of this work.
+
+In other words, when an unconsciouscious neural representation is really weak and competes for the access to consciousness, 
+can it become "weakly reportable", or is it just non reportable most of the time, and 100% reportable time to time?
+
+While this question is foundamentally fascinating, I think it is ill-posed. Especially when investigated with the tools of neuroscience: 
+I'm not convinced that the distributions of behavioral responses, or specific ERP components, can give a really convincing answer.
+
+To me, answering it requires defining and measuring more foundamental concepts in a much more robust way: in particular, the concept of a neural representation, 
+and dynamically relevant notions of all-or-noneness.
+
+For this reason, I have designed, with my supervisor Claire Sergent, a formal framework for neuro-cognitive modeling designed specifically for 
+dynamical hypothesis testing like the all-or-none question. 
+
+More than just a theoretical ground work, this project also includes simple fittable models that can make explicit dynamical hypotheses, 
+and test them against each-other.
+
+This project is called "LEADyna" for "Latent Evidence Accumulation Dynamics", it is still under revision and will be published very soon. 
+We are currently re-analyzing multiple datasets under this framework, including Sergent et al., 2021, the starting point of this work.
+
 Publications to come.
+
 [LEADyna](https://github.com/ThoHardy/LEADyna)
 
 ## From cognition to AI interpretability and NeuroAI
-Understanding AI reportability is a big question now. Since Anthropic released their J-Space paper, many articles developped or criticized its similarity with human functions.
+Understanding AI reportability is a big question now. Since Anthropic released their J-Space paper, many articles developped or criticized its similarity 
+with human functions.
+
 I think that a proper neuro-cognitive theory, including (but not only) the approach I propose for understanding human perception, should be usable on AI systems.
+
 I am thus currently working on translating some consciousness-related behavioral experiments commonly used in the field to LLMs, as a first approach on this question.
-I am also looking for opportunities to jointly explore the features of natural and artificial reportability - to me, a necessary step for understanding both these topics.
+
+I am also looking for opportunities to jointly explore the features of natural and artificial reportability - to me, 
+a necessary step for understanding both these topics.
+
 Publications to come.

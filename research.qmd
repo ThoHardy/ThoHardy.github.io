@@ -3,7 +3,7 @@ title: "Research"
 ---
 
 ## Latent dynamics of conscious access (EEG)
-Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: [LEADyna](https://github.com/ThoHardy/REPO).
+Dynamical-systems models of all-or-none conscious access, reanalysing Sergent et al. (2021). Paper in preparation. Code: [LEADyna](https://github.com/ThoHardy/LEADyna).
 
 ## All-or-none vs graded access: a formal framework
 Signal detection theory and its temporal extensions (SPRT, drift diffusion) used to state the debate precisely enough to test it.

@@ -21,7 +21,7 @@ website:
       - icon: github
         href: https://github.com/ThoHardy
       - icon: envelope
-        href: mailto:YOUR_EMAIL
+        href: mailto:thomas.hardy@u-pariscite.fr
 
 format:
   html:

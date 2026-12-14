@@ -8,7 +8,10 @@ about:
       href: https://github.com/ThoHardy
     - icon: mortarboard
       text: Google Scholar
-      href: YOUR_SCHOLAR_URL
+      href: https://scholar.google.com/citations?user=RL3pyswAAAAJ
+    - icon: file-earmark-person
+      text: CV
+      href: cv.pdf
 ---
 
 PhD candidate in computational neuroscience of consciousness at Université Paris Cité (expected 2027), ENS Ulm alumnus (Cognitive Studies).

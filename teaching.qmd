@@ -2,7 +2,14 @@
 title: "Teaching"
 ---
 
-**Mathematics for Cognitive Science**: ENS Cognitive Studies department (2022–2025), CogSup master's at Université Paris Cité (2025–).
+## Mathematics for Cognitive Science
 
-- [Linear algebra — slides](teaching/linalg.pdf) · [exercises](teaching/linalg_ex.pdf)
-- [Differential equations — slides](teaching/eqdiff.pdf) · [exercises](teaching/eqdiff_ex.pdf)
+Lecturer at the ENS Department of Cognitive Studies (2022–2025) and in the CogSup master's programme, Université Paris Cité (2025–present).
+
+| Chapter | Topic | Slides |
+|---|---|---|
+| 0 | Introduction: mathematics in the cognitive sciences | [PDF](teaching/chapter0.pdf) |
+| 1 | Introduction to linear algebra | [PDF](teaching/chapter1.pdf) |
+| 3 | Linear algebra 2: matrix operations | [PDF](teaching/chapter3.pdf) |
+| 5 | Probabilities & statistics | [PDF](teaching/chapter5.pdf) |
+| 6 | Statistics: dependence, Bayes and p-values | [PDF](teaching/chapter6.pdf) |

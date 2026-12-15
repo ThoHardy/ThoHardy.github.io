@@ -3,39 +3,29 @@ title: "Research"
 ---
 
 ## From consciousness to cognition in general
-My phd aims at answering an old question in consciousness science: is access consciousness an all-or-none, or a gradual phenomenon? 
 
-In other words, when an unconsciouscious neural representation is really weak and competes for the access to consciousness, 
-can it become "weakly reportable", or is it just non reportable most of the time, and 100% reportable time to time?
+My PhD addresses an old question in consciousness science: is access consciousness an all-or-none or a gradual phenomenon?
 
-While this question is foundamentally fascinating, I think it is ill-posed. Especially when investigated with the tools of neuroscience: 
-I'm not convinced that the distributions of behavioral responses, or specific ERP components, can give a really convincing answer.
+In other words, when an unconscious neural representation is very weak and competes for access to consciousness, can it become "weakly reportable"? Or is it simply not reportable most of the time, and fully reportable from time to time?
 
-To me, answering it requires defining and measuring more foundamental concepts in a much more robust way: in particular, the concept of a neural representation, 
-and dynamically relevant notions of all-or-noneness.
+While this question is fascinating, I think it is ill-posed, especially when investigated with the tools of neuroscience: I am not convinced that distributions of behavioral responses, or specific ERP components, can give a conclusive answer.
 
-For this reason, I have designed, with my supervisor Claire Sergent, a formal framework for neuro-cognitive modeling designed specifically for 
-dynamical hypothesis testing like the all-or-none question. 
+To me, answering it requires defining and measuring more fundamental concepts much more robustly: in particular, the concept of a neural representation, and dynamically relevant notions of all-or-noneness.
 
-More than just a theoretical ground work, this project also includes simple fittable models that can make explicit dynamical hypotheses, 
-and test them against each-other.
+For this reason, my supervisor Claire Sergent and I have designed a formal framework for neuro-cognitive modeling, built specifically to test dynamical hypotheses such as the all-or-none one.
 
-This project is called "LEADyna" for "Latent Evidence Accumulation Dynamics", it is still under revision and will be published very soon. 
-We are currently re-analyzing multiple datasets under this framework, including Sergent et al., 2021, the starting point of this work.
+Beyond this theoretical groundwork, the project also includes simple, fittable models that make dynamical hypotheses explicit and test them against each other.
 
-Publications to come.
-
-[LEADyna](https://github.com/ThoHardy/LEADyna)
+The project is called [LEADyna](https://github.com/ThoHardy/LEADyna), for "Latent Evidence Accumulation Dynamics", and a paper is in preparation. We are currently re-analyzing multiple datasets within this framework, including that of Sergent et al. (2021), the starting point of this work.
 
 ## From cognition to AI interpretability and NeuroAI
-Understanding AI reportability is a big question now. Since Anthropic released their J-Space paper, many articles developped or criticized its similarity 
-with human functions.
 
-I think that a proper neuro-cognitive theory, including (but not only) the approach I propose for understanding human perception, should be usable on AI systems.
+Understanding reportability in AI systems has become a major question. Since Anthropic released their J-Space paper, many articles have developed or criticized its similarity to human functions.
 
-I am thus currently working on translating some consciousness-related behavioral experiments commonly used in the field to LLMs, as a first approach on this question.
+I think that a proper neuro-cognitive theory, including (but not limited to) the approach I propose for understanding human perception, should be applicable to AI systems.
 
-I am also looking for opportunities to jointly explore the features of natural and artificial reportability - to me, 
-a necessary step for understanding both these topics.
+As a first step, I am currently adapting behavioral experiments commonly used in consciousness science to LLMs.
+
+I am also looking for opportunities to study natural and artificial reportability jointly, which I see as a necessary step towards understanding either of them.
 
 Publications to come.

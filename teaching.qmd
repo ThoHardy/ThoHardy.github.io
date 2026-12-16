@@ -4,13 +4,13 @@ title: "Teaching"
 
 ## Mathematics for Cognitive Science
 
-Lecturer at the ENS Department of Cognitive Studies (2022–2025) and in the CogSup master's programme, Université Paris Cité (2025–present).
+Lecturer at the ENS Department of Cognitive Studies (2022–2025) and in the CogSup master's programme, Université Paris Cité (2025–present). Chapters 3 & 4 are made by a colleague.
 
 | Chapter | Topic | Slides |
 |---|---|---|
 | 0 | Introduction: mathematics in the cognitive sciences | [PDF](teaching/chapter0.pdf) |
 | 1 | Introduction to linear algebra | [PDF](teaching/chapter1.pdf) |
-| 3 | Linear algebra 2: matrix operations | [PDF](teaching/chapter3.pdf) |
+| 2 | Linear algebra 2: matrix operations | [PDF](teaching/chapter3.pdf) |
 | 5 | Probabilities & statistics | [PDF](teaching/chapter5.pdf) |
 | 6 | Statistics: dependence, Bayes and p-values | [PDF](teaching/chapter6.pdf) |
 | 7 | Signal Detection Theory | [PDF](teaching/chapter7.pdf) |

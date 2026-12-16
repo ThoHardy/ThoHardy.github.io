@@ -13,3 +13,6 @@ Lecturer at the ENS Department of Cognitive Studies (2022–2025) and in the Cog
 | 3 | Linear algebra 2: matrix operations | [PDF](teaching/chapter3.pdf) |
 | 5 | Probabilities & statistics | [PDF](teaching/chapter5.pdf) |
 | 6 | Statistics: dependence, Bayes and p-values | [PDF](teaching/chapter6.pdf) |
+| 7 | Signal Detection Theory | [PDF](teaching/chapter7.pdf) |
+| 8 | Signal Detection Theory through time | [PDF](teaching/chapter8.pdf) |
+| 9 | Linear Decoding | [PDF](teaching/chapter9.pdf) |

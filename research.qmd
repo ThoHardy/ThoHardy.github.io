@@ -16,7 +16,8 @@ For this reason, my supervisor Claire Sergent and I have designed a formal frame
 
 Beyond this theoretical groundwork, the project also includes simple, fittable models that make dynamical hypotheses explicit and test them against each other.
 
-The project is called [LEADyna](https://github.com/ThoHardy/LEADyna), for "Latent Evidence Accumulation Dynamics", and a paper is in preparation. We are currently re-analyzing multiple datasets within this framework, including that of Sergent et al. (2021), the starting point of this work.
+The project is called LEADyna, for "Latent Evidence Accumulation Dynamics", and a paper is in preparation. 
+We are currently re-analyzing multiple datasets within this framework, including that of Sergent et al. (2021), the starting point of this work, and we will make the repository public once it is published.
 
 ## From cognition to AI interpretability and NeuroAI
 
